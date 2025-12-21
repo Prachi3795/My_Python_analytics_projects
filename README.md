@@ -1,0 +1,1 @@
+Analyzed sales data through exploratory data analysis to identify customer segments, top-performing products, and purchasing patterns of high-value buyers, enabling data-driven business insights using Python (NumPy, Pandas, Matplotlib).
